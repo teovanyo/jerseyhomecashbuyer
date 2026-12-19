@@ -1,0 +1,6 @@
+node_modules
+.next
+.git
+data/leads.jsonl
+.env*
+npm-debug.log*

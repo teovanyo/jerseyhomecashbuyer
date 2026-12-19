@@ -1,0 +1,897 @@
+{
+ "generatedAt": "2026-12-19",
+ "architecture": {
+  "services": 18,
+  "counties": 21,
+  "municipalities": 564,
+  "blogPosts": 30,
+  "blogCategories": 6
+ },
+ "clusters": [
+  {
+   "label": "Core: sell fast",
+   "slug": "sell-fast",
+   "targetUrl": "/services/sell-my-house-fast-nj/",
+   "note": "Statewide fast-sale intent; the service page is the money page and links to every county.",
+   "keywordsTracked": 21,
+   "keywordsWithVolume": 12,
+   "topKeywords": [
+    {
+     "keyword": "sell my house fast",
+     "volume": 9900,
+     "kd": 30,
+     "cpc": 18
+    },
+    {
+     "keyword": "sell my house fast near me",
+     "volume": 4400,
+     "kd": 48,
+     "cpc": 22.55
+    },
+    {
+     "keyword": "sell my house fast new jersey",
+     "volume": 390,
+     "kd": 13,
+     "cpc": 12.19
+    },
+    {
+     "keyword": "sell my house fast nj",
+     "volume": 390,
+     "kd": 26,
+     "cpc": 6.82
+    },
+    {
+     "keyword": "sell house fast new jersey",
+     "volume": 30,
+     "kd": 7,
+     "cpc": 7.29
+    },
+    {
+     "keyword": "how long does it take to sell a house in nj",
+     "volume": 10,
+     "kd": 1,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell house fast nj",
+     "volume": 10,
+     "kd": 7,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my home fast new jersey",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my home fast nj",
+     "volume": 10,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast for cash nj",
+     "volume": 10,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast in nj",
+     "volume": 10,
+     "kd": 5,
+     "cpc": 0
+    },
+    {
+     "keyword": "closing costs when selling a house in nj",
+     "volume": 1,
+     "kd": 1,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Core: we buy houses",
+   "slug": "we-buy-houses",
+   "targetUrl": "/services/we-buy-houses-nj/",
+   "note": "Direct-buyer intent; high CPC, moderate difficulty.",
+   "keywordsTracked": 10,
+   "keywordsWithVolume": 7,
+   "topKeywords": [
+    {
+     "keyword": "we buy houses near me",
+     "volume": 1900,
+     "kd": 5,
+     "cpc": 1203.33
+    },
+    {
+     "keyword": "we buy houses for cash nj",
+     "volume": 260,
+     "kd": 7,
+     "cpc": 7
+    },
+    {
+     "keyword": "we buy houses in nj",
+     "volume": 260,
+     "kd": 7,
+     "cpc": 527.06
+    },
+    {
+     "keyword": "we buy houses new jersey",
+     "volume": 260,
+     "kd": 7,
+     "cpc": 10.28
+    },
+    {
+     "keyword": "we buy houses nj",
+     "volume": 210,
+     "kd": 8,
+     "cpc": 12.44
+    },
+    {
+     "keyword": "we buy houses",
+     "volume": 140,
+     "kd": 45,
+     "cpc": 28.43
+    },
+    {
+     "keyword": "we buy ugly houses nj",
+     "volume": 50,
+     "kd": 1,
+     "cpc": 7.0
+    }
+   ]
+  },
+  {
+   "label": "Core: cash home buyers",
+   "slug": "cash-buyers",
+   "targetUrl": "/services/cash-home-buyers-nj/",
+   "note": "Cash-buyer comparison intent; support with legitimacy and pricing guides.",
+   "keywordsTracked": 9,
+   "keywordsWithVolume": 7,
+   "topKeywords": [
+    {
+     "keyword": "cash home buyers near me",
+     "volume": 2900,
+     "kd": 40,
+     "cpc": 30.87
+    },
+    {
+     "keyword": "cash home buyers nj",
+     "volume": 210,
+     "kd": 6,
+     "cpc": 9.08
+    },
+    {
+     "keyword": "cash buyers nj",
+     "volume": 110,
+     "kd": 6,
+     "cpc": 534.96
+    },
+    {
+     "keyword": "are cash home buyers legit",
+     "volume": 50,
+     "kd": 14,
+     "cpc": 5.93
+    },
+    {
+     "keyword": "cash home buyers new jersey",
+     "volume": 50,
+     "kd": 7,
+     "cpc": 1344.88
+    },
+    {
+     "keyword": "cash home buyers in nj",
+     "volume": 20,
+     "kd": null,
+     "cpc": 21.38
+    },
+    {
+     "keyword": "nj cash buyers",
+     "volume": 20,
+     "kd": 6,
+     "cpc": 10.7
+    }
+   ]
+  },
+  {
+   "label": "Core: cash offer",
+   "slug": "cash-offer",
+   "targetUrl": "/services/sell-house-for-cash-nj/",
+   "note": "Offer/valuation intent; the how-much-do-cash-buyers-pay guide supports it.",
+   "keywordsTracked": 13,
+   "keywordsWithVolume": 7,
+   "topKeywords": [
+    {
+     "keyword": "sell my house for cash",
+     "volume": 3600,
+     "kd": 36,
+     "cpc": 30.61
+    },
+    {
+     "keyword": "cash offer on my house",
+     "volume": 720,
+     "kd": 54,
+     "cpc": 2516.61
+    },
+    {
+     "keyword": "cash for houses nj",
+     "volume": 70,
+     "kd": 6,
+     "cpc": 17.22
+    },
+    {
+     "keyword": "how much do cash buyers pay for houses",
+     "volume": 50,
+     "kd": 6,
+     "cpc": 11.2
+    },
+    {
+     "keyword": "sell house for cash nj",
+     "volume": 30,
+     "kd": 2,
+     "cpc": 21.05
+    },
+    {
+     "keyword": "sell my house for cash nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "nj cash offer",
+     "volume": 1,
+     "kd": 1,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Core: as-is",
+   "slug": "as-is",
+   "targetUrl": "/services/sell-house-as-is-nj/",
+   "note": "As-is and no-repair modifier; strong match for our offer.",
+   "keywordsTracked": 9,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell my house as is",
+     "volume": 1300,
+     "kd": 4,
+     "cpc": 22.7
+    }
+   ]
+  },
+  {
+   "label": "Core: no realtor",
+   "slug": "no-realtor",
+   "targetUrl": "/services/sell-house-without-realtor-nj/",
+   "note": "Agent-alternative and FSBO intent.",
+   "keywordsTracked": 14,
+   "keywordsWithVolume": 8,
+   "topKeywords": [
+    {
+     "keyword": "sell house no realtor",
+     "volume": 1300,
+     "kd": 27,
+     "cpc": 4.38
+    },
+    {
+     "keyword": "sell house without realtor",
+     "volume": 1300,
+     "kd": 35,
+     "cpc": 4.51
+    },
+    {
+     "keyword": "for sale by owner nj",
+     "volume": 1000,
+     "kd": 30,
+     "cpc": 0.13
+    },
+    {
+     "keyword": "fsbo nj",
+     "volume": 210,
+     "kd": 28,
+     "cpc": 4.27
+    },
+    {
+     "keyword": "flat fee mls nj",
+     "volume": 50,
+     "kd": 9,
+     "cpc": 2.58
+    },
+    {
+     "keyword": "sell my house without an agent",
+     "volume": 50,
+     "kd": 31,
+     "cpc": 487.74
+    },
+    {
+     "keyword": "sell house without repairs",
+     "volume": 30,
+     "kd": null,
+     "cpc": 8.63
+    },
+    {
+     "keyword": "sell my house without a realtor nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Situation: inherited",
+   "slug": "inherited",
+   "targetUrl": "/services/sell-inherited-house-nj/",
+   "note": "Estate and probate cluster; supports the four inherited/estate guides.",
+   "keywordsTracked": 13,
+   "keywordsWithVolume": 3,
+   "topKeywords": [
+    {
+     "keyword": "probate attorney nj",
+     "volume": 1300,
+     "kd": 12,
+     "cpc": 4.25
+    },
+    {
+     "keyword": "sell inherited house",
+     "volume": 320,
+     "kd": 2,
+     "cpc": 153.46
+    },
+    {
+     "keyword": "probate nj",
+     "volume": 260,
+     "kd": 6,
+     "cpc": 0.15
+    }
+   ]
+  },
+  {
+   "label": "Situation: foreclosure",
+   "slug": "foreclosure",
+   "targetUrl": "/services/stop-foreclosure-nj/",
+   "note": "Foreclosure, tax lien, short sale; careful legal content with NJ Courts citations.",
+   "keywordsTracked": 17,
+   "keywordsWithVolume": 13,
+   "topKeywords": [
+    {
+     "keyword": "property tax relief nj",
+     "volume": 8100,
+     "kd": 16,
+     "cpc": 1.36
+    },
+    {
+     "keyword": "foreclosure nj",
+     "volume": 1600,
+     "kd": 8,
+     "cpc": 0.19
+    },
+    {
+     "keyword": "lis pendens nj",
+     "volume": 170,
+     "kd": 5,
+     "cpc": 0
+    },
+    {
+     "keyword": "short sale nj",
+     "volume": 140,
+     "kd": 7,
+     "cpc": 3.97
+    },
+    {
+     "keyword": "foreclosure timeline nj",
+     "volume": 50,
+     "kd": 5,
+     "cpc": 0
+    },
+    {
+     "keyword": "how to stop foreclosure in new jersey",
+     "volume": 50,
+     "kd": 6,
+     "cpc": 3.1
+    },
+    {
+     "keyword": "nj tax sale",
+     "volume": 40,
+     "kd": 2,
+     "cpc": 0
+    },
+    {
+     "keyword": "pre foreclosure nj",
+     "volume": 40,
+     "kd": 18,
+     "cpc": 0.14
+    },
+    {
+     "keyword": "deed in lieu nj",
+     "volume": 30,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "tax lien nj",
+     "volume": 30,
+     "kd": 19,
+     "cpc": 0
+    },
+    {
+     "keyword": "avoid foreclosure nj",
+     "volume": 10,
+     "kd": 1,
+     "cpc": 0
+    },
+    {
+     "keyword": "stop foreclosure nj",
+     "volume": 10,
+     "kd": 8,
+     "cpc": 7.56
+    },
+    {
+     "keyword": "property tax auction nj",
+     "volume": 1,
+     "kd": 1,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Situation: divorce",
+   "slug": "divorce",
+   "targetUrl": "/services/sell-house-during-divorce-nj/",
+   "note": "Divorce sale intent.",
+   "keywordsTracked": 5,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "divorce house nj",
+     "volume": 1,
+     "kd": 1,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Property: condo",
+   "slug": "condo",
+   "targetUrl": "/services/sell-condo-nj/",
+   "note": "Condo and townhome owners.",
+   "keywordsTracked": 4,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell condo fast",
+     "volume": 70,
+     "kd": 8,
+     "cpc": 30.1
+    }
+   ]
+  },
+  {
+   "label": "Property: apartment",
+   "slug": "apartment",
+   "targetUrl": "/services/sell-apartment-building-nj/",
+   "note": "Multi-family and apartment building owners.",
+   "keywordsTracked": 8,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell apartment building",
+     "volume": 20,
+     "kd": 11,
+     "cpc": 5.48
+    }
+   ]
+  },
+  {
+   "label": "Property: rental",
+   "slug": "rental",
+   "targetUrl": "/services/sell-rental-property-nj/",
+   "note": "Tenant-occupied and tired-landlord intent.",
+   "keywordsTracked": 9,
+   "keywordsWithVolume": 4,
+   "topKeywords": [
+    {
+     "keyword": "eviction nj",
+     "volume": 170,
+     "kd": 12,
+     "cpc": 0.91
+    },
+    {
+     "keyword": "sell rental property with tenants",
+     "volume": 140,
+     "kd": 21,
+     "cpc": 7.15
+    },
+    {
+     "keyword": "bad tenants nj",
+     "volume": 1,
+     "kd": 1,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell house with bad tenants",
+     "volume": 1,
+     "kd": 2,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Property: hoarder",
+   "slug": "hoarder",
+   "targetUrl": "/services/sell-hoarder-house-nj/",
+   "note": "Cluttered/hoarder estate situations.",
+   "keywordsTracked": 4,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell hoarder house",
+     "volume": 140,
+     "kd": 1,
+     "cpc": 9.82
+    }
+   ]
+  },
+  {
+   "label": "Property: fire",
+   "slug": "fire",
+   "targetUrl": "/services/sell-fire-damaged-house-nj/",
+   "note": "Fire damage.",
+   "keywordsTracked": 3,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell fire damaged house",
+     "volume": 210,
+     "kd": 5,
+     "cpc": 21.38
+    }
+   ]
+  },
+  {
+   "label": "Property: disaster",
+   "slug": "disaster",
+   "targetUrl": "/services/sell-flood-damaged-house-nj/",
+   "note": "Flood, water, mold, foundation.",
+   "keywordsTracked": 4,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "Property: vacant",
+   "slug": "vacant",
+   "targetUrl": "/services/sell-vacant-house-nj/",
+   "note": "Vacant homes and out-of-state owners.",
+   "keywordsTracked": 3,
+   "keywordsWithVolume": 1,
+   "topKeywords": [
+    {
+     "keyword": "sell vacant house",
+     "volume": 30,
+     "kd": 2,
+     "cpc": 8.52
+    }
+   ]
+  },
+  {
+   "label": "Property: land",
+   "slug": "land",
+   "targetUrl": "/services/sell-vacant-land-nj/",
+   "note": "Vacant land.",
+   "keywordsTracked": 1,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "Property: mobile home",
+   "slug": "mobile-home",
+   "targetUrl": "/services/sell-mobile-home-nj/",
+   "note": "Manufactured homes.",
+   "keywordsTracked": 2,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "Local: sell fast",
+   "slug": "local-sell-fast",
+   "targetUrl": "/sell-my-house-fast/<municipality>/",
+   "note": "One page per municipality; primary local keyword.",
+   "keywordsTracked": 808,
+   "keywordsWithVolume": 23,
+   "topKeywords": [
+    {
+     "keyword": "sell my house fast elizabeth nj",
+     "volume": 20,
+     "kd": null,
+     "cpc": 7.61
+    },
+    {
+     "keyword": "sell my house fast atlantic city nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast bloomfield nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast cherry hill nj",
+     "volume": 10,
+     "kd": 2,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast clifton nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast deptford nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast east windsor nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast edison nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast hamilton nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast jersey city nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast maplewood nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast montclair nj",
+     "volume": 10,
+     "kd": 2,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast riverside nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast trenton nj",
+     "volume": 10,
+     "kd": 1,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast vineland nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Local: we buy houses",
+   "slug": "local-we-buy",
+   "targetUrl": "/sell-my-house-fast/<municipality>/",
+   "note": "Same page, supporting keyword.",
+   "keywordsTracked": 808,
+   "keywordsWithVolume": 13,
+   "topKeywords": [
+    {
+     "keyword": "we buy houses edison nj",
+     "volume": 30,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses newark nj",
+     "volume": 30,
+     "kd": 1,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses woodbridge nj",
+     "volume": 20,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses trenton nj",
+     "volume": 10,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses camden nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses east windsor nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses evesham nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses ewing nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses hamilton nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses paterson nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses pemberton nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses robbinsville nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses willingboro nj",
+     "volume": 1,
+     "kd": 4,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Local: cash buyers",
+   "slug": "local-cash-buyers",
+   "targetUrl": "/sell-my-house-fast/<municipality>/",
+   "note": "Same page, supporting keyword.",
+   "keywordsTracked": 808,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "Local: as-is",
+   "slug": "local-as-is",
+   "targetUrl": "/sell-my-house-fast/<municipality>/",
+   "note": "Same page, supporting keyword.",
+   "keywordsTracked": 808,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "Local: cash offer",
+   "slug": "local-cash-offer",
+   "targetUrl": "/sell-my-house-fast/<municipality>/",
+   "note": "Same page, supporting keyword.",
+   "keywordsTracked": 808,
+   "keywordsWithVolume": 0,
+   "topKeywords": []
+  },
+  {
+   "label": "County",
+   "slug": "county",
+   "targetUrl": "/counties/<county>/",
+   "note": "21 county hubs targeting county-level sell-fast, we-buy, cash-buyer, and as-is terms.",
+   "keywordsTracked": 84,
+   "keywordsWithVolume": 11,
+   "topKeywords": [
+    {
+     "keyword": "sell my house fast mercer county nj",
+     "volume": 10,
+     "kd": 2,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast middlesex county nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast monmouth county nj",
+     "volume": 10,
+     "kd": null,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses bergen county nj",
+     "volume": 10,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "sell my house fast burlington county nj",
+     "volume": 1,
+     "kd": 2,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses burlington county nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses camden county nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses mercer county nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses middlesex county nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses monmouth county nj",
+     "volume": 1,
+     "kd": 3,
+     "cpc": 0
+    },
+    {
+     "keyword": "we buy houses ocean county nj",
+     "volume": 1,
+     "kd": null,
+     "cpc": 0
+    }
+   ]
+  },
+  {
+   "label": "Broad/national ideas",
+   "slug": "ideas",
+   "targetUrl": "/blog/",
+   "note": "Broad national keyword ideas from Serpstat; used for blog topics and context, not as primary local targets.",
+   "keywordsTracked": 878,
+   "keywordsWithVolume": 878,
+   "topKeywords": []
+  }
+ ]
+}

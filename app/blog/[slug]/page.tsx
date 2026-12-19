@@ -22,7 +22,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlog(slug);
   if (!post) return {};
   const path = `/blog/${post.slug}/`;
-  const img = CATEGORY_IMAGES[post.categorySlug];
   return {
     title: { absolute: post.seoTitle },
     description: post.metaDescription,

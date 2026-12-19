@@ -15,7 +15,7 @@ SEO-first lead generation site for **jerseyhomecashbuyer.com**, a direct cash ho
   - local FAQ, nearby-town links with distances, and a prefilled offer form.
 - **30 blog posts** in 6 categories, written with the OpenAI API from a verified New Jersey fact sheet and official source links.
 - **Trust/utility pages**: how it works, about, FAQ, contact, data sources, photo credits, privacy, terms.
-- **Technical SEO**: canonical URLs (consistent trailing slash), sitemap, robots, RSS feed, `llms.txt`, Open Graph/Twitter metadata, Organization/WebSite/Service/FAQPage/BreadcrumbList/ItemList/BlogPosting JSON-LD, breadcrumbs, internal links.
+- **Technical SEO**: canonical URLs (consistent trailing slash), full sitemap plus segmented sitemap index (`/sitemap-index.xml` → pages, counties, cities, services, blog), robots, RSS feed, `llms.txt`, IndexNow key for Bing/Yandex/Seznam, Open Graph/Twitter metadata, Organization/WebSite/Service/FAQPage/BreadcrumbList/ItemList/BlogPosting JSON-LD, breadcrumbs, internal links.
 - **Lead API** (`/api/lead/`): validates submissions, stores them as JSONL, and emails the team through Resend when configured.
 
 ## Stack
@@ -110,7 +110,8 @@ The OpenAI scripts read `OPENAI_API_KEY` from `~/aivideos/.env` by default; set 
 | `/services/[slug]/` | 18 service pages |
 | `/blog/`, `/blog/[slug]/`, `/blog/category/[slug]/` | 30 guides, 6 categories |
 | `/api/lead/` | Lead intake (POST) |
-| `/sitemap.xml`, `/robots.txt`, `/feed.xml`, `/llms.txt` | Technical SEO |
+| `/sitemap.xml`, `/sitemap-index.xml`, `/sitemaps/*.xml`, `/robots.txt`, `/feed.xml`, `/llms.txt` | Technical SEO |
+| `/<indexnow-key>.txt` | IndexNow key verification file (see `data/indexnow.json`) |
 
 ## Content and compliance notes
 

@@ -10,8 +10,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
-      { source: "/sitemap-index.xml", destination: "/sitemap.xml", permanent: true },
-      { source: "/sitemap_index.xml", destination: "/sitemap.xml", permanent: true },
+      { source: "/sitemap_index.xml", destination: "/sitemap-index.xml", permanent: true },
+      { source: "/sitemap-index", destination: "/sitemap-index.xml", permanent: true },
       { source: "/sitemap", destination: "/sitemap.xml", permanent: true },
       { source: "/sell-my-house-fast", destination: "/new-jersey", permanent: true },
       { source: "/we-buy-houses-nj", destination: "/services/we-buy-houses-nj", permanent: true },
